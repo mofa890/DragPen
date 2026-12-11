@@ -35,7 +35,7 @@
 
       <h2>1. Data DragPen Does NOT Collect</h2>
       <ul>
-        <li>We do <strong>not</strong> upload, view, or store your screen recordings, annotations, `.mypen` files, imported PDFs, or pasted images.</li>
+        <li>We do <strong>not</strong> upload, view, or store your screen recordings, annotations, <code>.mypen</code> files, imported PDFs, or pasted images.</li>
         <li>We do <strong>not</strong> record keystrokes, monitor desktop activity outside the DragPen canvas, or sell user data to third parties.</li>
         <li>Handwriting-to-LaTeX recognition runs locally offline on your Windows device.</li>
       </ul>
@@ -48,16 +48,22 @@
 
       <h2>3. Pro License Activation &amp; Billing Data</h2>
       <ul>
-        <li>If you purchase DragPen Pro, payment details (card, UPI, billing address, tax invoices) are processed directly and securely by our Merchant of Record payment partner. DragPen never stores raw card numbers.</li>
-        <li>When activating a Pro license key inside the app, DragPen transmits only your license key and a one-way cryptographic hash of your Windows device identifier over HTTPS to validate your allowed device count.</li>
+        <li>If you purchase DragPen Pro, payment details (card, UPI, billing address, tax invoices) are processed directly and securely by our Merchant of Record partner, <strong>Dodo Payments</strong>. DragPen never sees or stores raw card numbers.</li>
+        <li>When activating a Pro license key inside the app, DragPen transmits over HTTPS only your license key, your Windows computer name (so you can recognize activated devices), and a one-way cryptographic SHA-256 hash of your device identifier to enforce your allowed device limit.</li>
+        <li>Local license tokens are stored encrypted on your PC using Windows DPAPI.</li>
       </ul>
 
-      <h2>4. Software Updates</h2>
+      <h2>4. Website Privacy &amp; Cookies</h2>
+      <p>
+        This website sets no third-party advertising cookies or behavioral analytics trackers.
+      </p>
+
+      <h2>5. Software Updates</h2>
       <p>
         Optional update checks read release metadata and verify cryptographic SHA-256 package hashes before downloading updates.
       </p>
 
-      <h2>5. Contact &amp; Data Requests</h2>
+      <h2>6. Contact &amp; Data Requests</h2>
       <p>
         If you wish to ask about privacy or request removal of license activation records associated with your purchase email, contact
         <a href="mailto:mfa75251@gmail.com">mfa75251@gmail.com</a>.
