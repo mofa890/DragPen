@@ -267,7 +267,7 @@ a:hover {
 /* UI Preview Gallery */
 .ui-grid {
   display: grid;
-  grid-template-columns: 1.5fr 1fr;
+  grid-template-columns: 1.35fr 1fr;
   gap: 22px;
   align-items: stretch;
 }
@@ -307,8 +307,8 @@ a:hover {
 
 .ui-vertical-layout {
   display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 18px;
+  grid-template-columns: 132px minmax(0, 1fr);
+  gap: 20px;
   align-items: center;
   height: 100%;
 }
@@ -317,7 +317,7 @@ a:hover {
   background: linear-gradient(135deg, #f1f5f9 0%, #e0e7ff 100%);
   border: 1px solid var(--border);
   border-radius: 14px;
-  padding: 12px 14px;
+  padding: 12px 10px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -325,7 +325,7 @@ a:hover {
 
 .ui-stage-vertical img {
   display: block;
-  height: 360px;
+  height: 320px;
   width: auto;
   max-width: 100%;
 }
