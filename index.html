@@ -15,7 +15,7 @@
         <img src="favicon.png" alt="DragPen Logo" />
         <span>DragPen</span>
       </a>
-      <nav class="nav-links">
+      <nav class="nav-links" id="primaryNav">
         <a href="#interface">UI Preview</a>
         <a href="#features">Features</a>
         <a href="#pricing">Pricing</a>
@@ -23,7 +23,10 @@
         <a href="refund.html">Refund Policy</a>
         <a href="mailto:mfa75251@gmail.com">Support</a>
       </nav>
-      <a class="btn btn-primary" href="#pricing">Get DragPen</a>
+      <div class="nav-actions">
+        <a class="btn btn-primary" href="#pricing">Get DragPen</a>
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNav">&#9776;</button>
+      </div>
     </div>
   </header>
 
@@ -107,6 +110,7 @@
                 loading="lazy"
               />
             </div>
+            <p class="ui-swipe-hint">Swipe sideways to inspect every toolbar icon clearly</p>
             <div class="pill-list" style="margin-top: 16px;">
               <span class="pill">Resizable Width (No Reflow)</span>
               <span class="pill">Draw / Interact Toggle</span>
@@ -255,7 +259,7 @@
           </div>
           <div class="card">
             <h3>Can I try Pro features before buying?</h3>
-            <p>Yes. Every Windows device includes a built-in, one-time <strong>7-day Free Pro Trial</strong> inside <em>Settings &rarr; License</em> with no credit card required (never resets on alternate emails or reinstalls), alongside the permanent Free tier.</p>
+            <p>Yes. Every Windows PC includes a built-in, no-card <strong>7-day Free Pro Trial</strong> inside <em>Settings &rarr; License</em> alongside the permanent Free tier (one trial per Windows device).</p>
           </div>
           <div class="card">
             <h3>Can I move my Lifetime license to a new laptop?</h3>
@@ -271,7 +275,7 @@
           </div>
           <div class="card">
             <h3>What is your refund policy?</h3>
-            <p>Your first-time Pro Monthly or Pro Lifetime purchase includes a one-time <strong>14-day money-back guarantee</strong> (strictly 1 refund per customer/device; subsequent renewals and re-purchases after a prior refund are non-refundable). Email <a href="mailto:mfa75251@gmail.com">mfa75251@gmail.com</a> with your order ID. See our <a href="refund.html">Refund Policy</a>.</p>
+            <p>Every first-time DragPen Pro purchase (Monthly or Lifetime) includes a straightforward <strong>14-day money-back guarantee</strong>. If DragPen doesn&rsquo;t suit your tablet, monitors, or workflow, simply email <a href="mailto:mfa75251@gmail.com">mfa75251@gmail.com</a> with your order ID for a prompt refund. See our <a href="refund.html">Refund Policy</a> for full terms and fair-use limits.</p>
           </div>
         </div>
       </div>
@@ -324,6 +328,21 @@
         }
       });
     });
+
+    const navToggle = document.querySelector(".nav-toggle");
+    const primaryNav = document.getElementById("primaryNav");
+    if (navToggle && primaryNav) {
+      navToggle.addEventListener("click", () => {
+        const isOpen = primaryNav.classList.toggle("is-open");
+        navToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+      primaryNav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          primaryNav.classList.remove("is-open");
+          navToggle.setAttribute("aria-expanded", "false");
+        });
+      });
+    }
   </script>
 </body>
 </html>

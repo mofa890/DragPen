@@ -14,38 +14,38 @@
         <img src="favicon.png" alt="DragPen Logo" />
         <span>DragPen</span>
       </a>
-      <nav class="nav-links">
+      <nav class="nav-links" id="primaryNav">
         <a href="index.html">Home</a>
         <a href="terms.html">Terms</a>
         <a href="privacy.html">Privacy</a>
         <a href="mailto:mfa75251@gmail.com">Support</a>
       </nav>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNav">&#9776;</button>
     </div>
   </header>
 
   <main class="container">
     <article class="legal-box">
       <h1>14-Day Money-Back Guarantee &amp; Refund Policy</h1>
-      <p class="legal-updated">Last updated: December 11, 2026 · Contact: <a href="mailto:mfa75251@gmail.com">mfa75251@gmail.com</a></p>
+      <p class="legal-updated">Last updated: December 13, 2026 · Publisher: Mohd Faisal (DragPen), Bilariyaganj, Azamgarh, Uttar Pradesh, India · Contact: <a href="mailto:mfa75251@gmail.com">mfa75251@gmail.com</a></p>
 
       <p>
         We want every educator and presenter to feel confident trying <strong>DragPen Pro</strong> on their own Windows PC,
-        drawing tablet, and stylus setup. Alongside DragPen Free and our built-in <strong>one-time</strong> no-card 7-day Free Pro Trial
-        (per Windows device), eligible first-time initial purchases are backed by a straightforward <strong>14-day money-back guarantee</strong>.
+        drawing tablet, and stylus setup. Alongside DragPen Free and our built-in no-card <strong>7-day Free Pro Trial</strong>,
+        all first-time paid plans are backed by our friendly <strong>14-day money-back guarantee</strong>.
       </p>
 
-      <h2>1. 14-Day Guarantee (First-Time Purchase Only)</h2>
+      <h2>1. 14-Day Money-Back Guarantee</h2>
       <p>
-        Each customer is eligible for a <strong>one-time 14-day money-back guarantee</strong> strictly on their
-        <strong>first-time initial purchase</strong> of either paid plan within <strong>14 calendar days</strong> of the original purchase date:
+        Your first purchase of either paid plan is eligible for a full refund within <strong>14 calendar days</strong> of your original checkout date:
       </p>
       <ul>
-        <li><strong>DragPen Pro Monthly ($6/month)</strong> — first-time initial subscription order only</li>
-        <li><strong>DragPen Pro Lifetime ($59 one-time)</strong> — first-time one-time license purchase only</li>
+        <li><strong>DragPen Pro Monthly ($6/month)</strong> &mdash; full refund on your initial subscription order within 14 days</li>
+        <li><strong>DragPen Pro Lifetime ($59 one-time)</strong> &mdash; full refund on your initial lifetime purchase within 14 days</li>
       </ul>
 
       <h2>2. What Qualifies for a Refund?</h2>
-      <p>Within your first 14 calendar days, you may request a full refund for any reason—you do not need to prove a technical defect. Covered situations include:</p>
+      <p>Within your first 14 calendar days, you can request a full refund for any reason&mdash;no lengthy explanation or proof of defect required. Covered situations include:</p>
       <ul>
         <li>DragPen Pro does not behave as expected on your Windows 10/11 hardware or multi-monitor display setup.</li>
         <li>Your drawing tablet or stylus (Wacom, Huion, XP-Pen, Windows Ink, touchscreen) does not feel right for your workflow.</li>
@@ -55,9 +55,9 @@
 
       <h2>3. How to Request a Refund</h2>
       <ul>
-        <li>Email <a href="mailto:mfa75251@gmail.com">mfa75251@gmail.com</a> directly within <strong>14 calendar days</strong> of your initial purchase date (sharing brief feedback is optional and never required).</li>
-        <li>Include your <strong>Order ID</strong> or the email address used during checkout so we can verify your completed payment and initiate the refund in our Dodo Payments dashboard.</li>
-        <li>Please contact <a href="mailto:mfa75251@gmail.com">mfa75251@gmail.com</a> (and Dodo Payments, per Dodo&rsquo;s Buyer Terms) before filing a card or bank chargeback so your request can be resolved directly; meritless chargebacks may result in account/device restriction under Dodo Payments&rsquo; Buyer Terms.</li>
+        <li>Email <a href="mailto:mfa75251@gmail.com">mfa75251@gmail.com</a> within <strong>14 calendar days</strong> of your purchase date (brief feedback is optional and always appreciated).</li>
+        <li>Include your <strong>Order ID</strong> or checkout email address so we can locate your completed payment and process your refund promptly via our Dodo Payments dashboard.</li>
+        <li>Please contact us at <a href="mailto:mfa75251@gmail.com">mfa75251@gmail.com</a> before opening a card or bank dispute so we can resolve your refund quickly and directly.</li>
       </ul>
 
       <h2>4. Merchant of Record Handling, Timing &amp; License Status</h2>
@@ -102,5 +102,15 @@
       </div>
     </div>
   </footer>
+  <script>
+    const navToggle = document.querySelector(".nav-toggle");
+    const primaryNav = document.getElementById("primaryNav");
+    if (navToggle && primaryNav) {
+      navToggle.addEventListener("click", () => {
+        const open = primaryNav.classList.toggle("is-open");
+        navToggle.setAttribute("aria-expanded", String(open));
+      });
+    }
+  </script>
 </body>
 </html>

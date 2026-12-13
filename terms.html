@@ -14,23 +14,24 @@
         <img src="favicon.png" alt="DragPen Logo" />
         <span>DragPen</span>
       </a>
-      <nav class="nav-links">
+      <nav class="nav-links" id="primaryNav">
         <a href="index.html">Home</a>
         <a href="privacy.html">Privacy</a>
         <a href="refund.html">Refund Policy</a>
         <a href="mailto:mfa75251@gmail.com">Support</a>
       </nav>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNav">&#9776;</button>
     </div>
   </header>
 
   <main class="container">
     <article class="legal-box">
       <h1>Terms of Service &amp; Software License Agreement (EULA)</h1>
-      <p class="legal-updated">Last updated: December 11, 2026 · Contact: <a href="mailto:mfa75251@gmail.com">mfa75251@gmail.com</a></p>
+      <p class="legal-updated">Last updated: December 13, 2026 · Publisher: Mohd Faisal (DragPen), Bilariyaganj, Azamgarh, Uttar Pradesh, India · Contact: <a href="mailto:mfa75251@gmail.com">mfa75251@gmail.com</a></p>
 
       <p>
         By downloading, installing, or purchasing <strong>DragPen</strong> ("the Software"), you agree to these Terms of Service
-        and End-User License Agreement between you ("User") and DragPen ("Publisher").
+        and End-User License Agreement between you ("User") and <strong>Mohd Faisal</strong>, sole proprietor and publisher of DragPen ("Publisher").
       </p>
 
       <h2>1. Proprietary License Grant</h2>
@@ -93,5 +94,15 @@
       </div>
     </div>
   </footer>
+  <script>
+    const navToggle = document.querySelector(".nav-toggle");
+    const primaryNav = document.getElementById("primaryNav");
+    if (navToggle && primaryNav) {
+      navToggle.addEventListener("click", () => {
+        const open = primaryNav.classList.toggle("is-open");
+        navToggle.setAttribute("aria-expanded", String(open));
+      });
+    }
+  </script>
 </body>
 </html>

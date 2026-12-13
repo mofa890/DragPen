@@ -14,19 +14,20 @@
         <img src="favicon.png" alt="DragPen Logo" />
         <span>DragPen</span>
       </a>
-      <nav class="nav-links">
+      <nav class="nav-links" id="primaryNav">
         <a href="index.html">Home</a>
         <a href="terms.html">Terms</a>
         <a href="refund.html">Refund Policy</a>
         <a href="mailto:mfa75251@gmail.com">Support</a>
       </nav>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNav">&#9776;</button>
     </div>
   </header>
 
   <main class="container">
     <article class="legal-box">
       <h1>Privacy Policy</h1>
-      <p class="legal-updated">Last updated: December 11, 2026 · Contact: <a href="mailto:mfa75251@gmail.com">mfa75251@gmail.com</a></p>
+      <p class="legal-updated">Last updated: December 13, 2026 · Publisher: Mohd Faisal (DragPen), Bilariyaganj, Azamgarh, Uttar Pradesh, India · Contact: <a href="mailto:mfa75251@gmail.com">mfa75251@gmail.com</a></p>
 
       <p>
         DragPen is built with an <strong>offline-first architecture</strong>. Your teaching notes, screen annotations,
@@ -49,7 +50,7 @@
       <h2>3. Pro License Activation &amp; Billing Data</h2>
       <ul>
         <li>If you purchase DragPen Pro, payment details (card, UPI, billing address, tax invoices) are processed directly and securely by our Merchant of Record partner, <strong>Dodo Payments</strong>. DragPen never sees or stores raw card numbers.</li>
-        <li>When activating a Pro license key inside the app, DragPen transmits over HTTPS only your license key, your Windows computer name (so you can recognize activated devices), and a one-way cryptographic SHA-256 hash of your device identifier to enforce your allowed device limit.</li>
+        <li>When activating a Pro license key inside the app, DragPen transmits over HTTPS only your license key, your Windows computer name (so you can recognize activated devices), and a one-way cryptographic SHA-256 hash of your device identifier to enforce your allowed device limit and prevent duplicate refund or free-trial abuse.</li>
         <li>Local license tokens are stored encrypted on your PC using Windows DPAPI.</li>
       </ul>
 
@@ -66,7 +67,7 @@
       <h2>6. Contact &amp; Data Requests</h2>
       <p>
         Under applicable data protection laws (including GDPR and CCPA rights to access or delete personal records), if you wish to ask about privacy
-        or request removal of license activation records associated with your purchase email, contact
+        or request removal of license activation records associated with your purchase email, contact <strong>Mohd Faisal</strong> (Publisher, DragPen — Bilariyaganj, Azamgarh, Uttar Pradesh, India) at
         <a href="mailto:mfa75251@gmail.com">mfa75251@gmail.com</a>.
       </p>
     </article>
@@ -82,5 +83,15 @@
       </div>
     </div>
   </footer>
+  <script>
+    const navToggle = document.querySelector(".nav-toggle");
+    const primaryNav = document.getElementById("primaryNav");
+    if (navToggle && primaryNav) {
+      navToggle.addEventListener("click", () => {
+        const open = primaryNav.classList.toggle("is-open");
+        navToggle.setAttribute("aria-expanded", String(open));
+      });
+    }
+  </script>
 </body>
 </html>
