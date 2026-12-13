@@ -33,18 +33,19 @@
   <main>
     <section class="hero">
       <div class="container">
-        <div class="badge">Windows 11 &amp; Windows 10 · ~20 MB Lightweight Installer · Offline-First</div>
+        <div class="badge">Windows 11 &amp; Windows 10 · 21.5 MB Lightweight Installer · Offline-First</div>
         <h1>Teach, Draw &amp; Present Over <span>Any Screen</span> Without Lag.</h1>
         <p class="lead">
           DragPen combines a pressure-sensitive desktop annotation overlay, an interactive multi-page Whiteboard,
           a zero-bloat native PDF Viewer, and a Cambria Math Equation Studio in one featherlight Windows app.
         </p>
         <div class="hero-cta">
-          <a class="btn btn-primary" href="#pricing" data-action="download-free">Download Free Version</a>
+          <a class="btn btn-primary" href="https://github.com/mofa890/DragPen/releases/download/v1.1.0-free/DragPenFreeSetup-v1.1.0.exe" data-checkout="free" rel="noopener">Download Free Edition (v1.1.0)</a>
           <a class="btn btn-secondary" href="#pricing">View Pro &amp; Lifetime Plans</a>
         </div>
         <p class="hero-meta">
-          Works seamlessly on Zoom, Google Meet, Microsoft Teams, OBS &amp; PowerPoint · Windows Ink &amp; Wacom/Huion/XP-Pen ready
+          Works seamlessly on Zoom, Google Meet, Microsoft Teams, OBS &amp; PowerPoint · Windows Ink &amp; Wacom/Huion/XP-Pen ready<br />
+          First launch note: if Windows SmartScreen prompts on this unsigned indie release, click <strong>More info &rarr; Run anyway</strong>.
         </p>
 
         <div class="showcase-card">
@@ -202,7 +203,7 @@
               <li>Undo / Redo &amp; Basic Screenshot Capture</li>
               <li>Copy &amp; Paste desktop annotations</li>
             </ul>
-            <a class="btn btn-secondary" href="#download-notice" data-checkout="free">Download Free</a>
+            <a class="btn btn-secondary" href="https://github.com/mofa890/DragPen/releases/download/v1.1.0-free/DragPenFreeSetup-v1.1.0.exe" data-checkout="free" rel="noopener">Download Free (21.5 MB)</a>
           </div>
 
           <!-- Monthly Plan -->
@@ -241,8 +242,9 @@
           </div>
         </div>
         <p class="pricing-note">
-          Applicable regional taxes (such as India GST or EU VAT) are automatically calculated and remitted at checkout by our Merchant of Record (Dodo Payments).
-          Supports UPI, Credit/Debit Cards, and International payments. Covered by a <a href="refund.html">14-day refund policy</a>.
+          Applicable regional taxes (such as India GST or EU VAT) are automatically calculated and remitted at checkout once Dodo Payments Pro checkout activates.
+          Supports UPI, Credit/Debit Cards, and International payments. Covered by our <a href="refund.html">14-day refund policy</a>.<br />
+          <strong>Free Installer SHA-256:</strong> <code>0A69B12FA6C83A1A036753E50F0DA38D6347A2291F5D101F2B64216E8E1970FD</code>
         </p>
       </div>
     </section>
@@ -299,7 +301,7 @@
   <script>
     // Replace "#" with live Merchant-of-Record / installer URLs when activated:
     const DRAGPEN_LINKS = {
-      free: "",
+      free: "https://github.com/mofa890/DragPen/releases/download/v1.1.0-free/DragPenFreeSetup-v1.1.0.exe",
       monthly: "",
       lifetime: ""
     };
@@ -320,7 +322,7 @@
         const url = DRAGPEN_LINKS[key] || "";
         if (!url) {
           ev.preventDefault();
-          showNotice("DragPen checkout & public installer links are being finalized. Contact mfa75251@gmail.com for early access.");
+          showNotice("DragPen Pro checkout links will activate upon Dodo Payments review approval. Download the Free Edition now or email mfa75251@gmail.com.");
         } else {
           btn.setAttribute("href", url);
           btn.setAttribute("target", "_blank");
