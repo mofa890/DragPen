@@ -220,7 +220,7 @@
               <li>Multi-Monitor Mixed-DPI &amp; Session Save/Restore</li>
               <li>14-day offline classroom grace period</li>
             </ul>
-            <a class="btn btn-secondary" href="#checkout" data-checkout="monthly">Subscribe Monthly ($6/mo)</a>
+            <a class="btn btn-secondary" href="https://checkout.dodopayments.com/buy/pdt_0Nu9PcXQkufEG498W59PB?quantity=1&amp;redirect_url=https://mofa890.github.io%2FDragPen%2F&amp;showDiscounts=false" data-checkout="monthly" target="_blank" rel="noopener">Subscribe Monthly ($6/mo)</a>
           </div>
 
           <!-- Lifetime Plan -->
@@ -238,13 +238,16 @@
               <li>Priority email support (<a href="mailto:mfa75251@gmail.com">mfa75251@gmail.com</a>)</li>
               <li>Backed by our 14-day money-back guarantee</li>
             </ul>
-            <a class="btn btn-primary" href="#checkout" data-checkout="lifetime">Buy Lifetime ($59)</a>
+            <a class="btn btn-primary" href="https://checkout.dodopayments.com/buy/pdt_0Nu9PalejhvN8tr4rynXa?quantity=1&amp;redirect_url=https://mofa890.github.io%2FDragPen%2F&amp;showDiscounts=false" data-checkout="lifetime" target="_blank" rel="noopener">Buy Lifetime ($59)</a>
           </div>
         </div>
         <p class="pricing-note">
-          Applicable regional taxes (such as India GST or EU VAT) are automatically calculated and remitted at checkout once Dodo Payments Pro checkout activates.
+          <strong>Already purchased or want the 7-day Free Pro Trial?</strong>
+          <a href="https://github.com/mofa890/DragPen/releases/download/v1.1.0/DragPenSetup-v1.1.0.exe" data-checkout="pro" rel="noopener"><strong>Download DragPen Pro / 7-Day Trial Installer (v1.1.0, 22.5 MB)</strong></a><br />
+          Applicable regional taxes (such as India GST or EU VAT) are automatically calculated and remitted at checkout by Dodo Payments.
           Supports UPI, Credit/Debit Cards, and International payments. Covered by our <a href="refund.html">14-day refund policy</a>.<br />
-          <strong>Free Installer SHA-256:</strong> <code>0A69B12FA6C83A1A036753E50F0DA38D6347A2291F5D101F2B64216E8E1970FD</code>
+          <strong>Free Installer SHA-256:</strong> <code>0A69B12FA6C83A1A036753E50F0DA38D6347A2291F5D101F2B64216E8E1970FD</code><br />
+          <strong>Pro Installer SHA-256:</strong> <code>6FC33CEDDBE0894BD6F837D3EF8C5E7C59D9376F8519B160BBFF00E3D6B79D79</code>
         </p>
       </div>
     </section>
@@ -273,7 +276,7 @@
           </div>
           <div class="card">
             <h3>How are license keys delivered and billed?</h3>
-            <p>Payments, tax invoices, and receipts are handled securely by <strong>Dodo Payments</strong> (our Merchant of Record). Immediately after checkout, your Pro License Key is emailed to you—paste it into <em>Settings &rarr; License</em> inside DragPen.</p>
+            <p>Payments, tax invoices, and receipts are handled securely by <strong>Dodo Payments</strong> (our Merchant of Record). Immediately after checkout, your Pro License Key is emailed to you—install <a href="https://github.com/mofa890/DragPen/releases/download/v1.1.0/DragPenSetup-v1.1.0.exe" data-checkout="pro" rel="noopener">DragPen Pro (v1.1.0)</a> and paste it into <em>Settings &rarr; License</em>.</p>
           </div>
           <div class="card">
             <h3>What is your refund policy?</h3>
@@ -302,8 +305,9 @@
     // Replace "#" with live Merchant-of-Record / installer URLs when activated:
     const DRAGPEN_LINKS = {
       free: "https://github.com/mofa890/DragPen/releases/download/v1.1.0-free/DragPenFreeSetup-v1.1.0.exe",
-      monthly: "",
-      lifetime: ""
+      pro: "https://github.com/mofa890/DragPen/releases/download/v1.1.0/DragPenSetup-v1.1.0.exe",
+      monthly: "https://checkout.dodopayments.com/buy/pdt_0Nu9PcXQkufEG498W59PB?quantity=1&redirect_url=https://mofa890.github.io%2FDragPen%2F&showDiscounts=false",
+      lifetime: "https://checkout.dodopayments.com/buy/pdt_0Nu9PalejhvN8tr4rynXa?quantity=1&redirect_url=https://mofa890.github.io%2FDragPen%2F&showDiscounts=false"
     };
 
     const toast = document.getElementById("noticeToast");
