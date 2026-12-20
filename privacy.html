@@ -27,7 +27,7 @@
   <main class="container">
     <article class="legal-box">
       <h1>Privacy Policy</h1>
-      <p class="legal-updated">Last updated: December 13, 2026 · Publisher: Mohd Faisal (DragPen), Bilariyaganj, Azamgarh, Uttar Pradesh, India · Contact: <a href="mailto:mfa75251@gmail.com">mfa75251@gmail.com</a></p>
+      <p class="legal-updated">Last updated: December 21, 2026 · Publisher: Mohd Faisal (DragPen), Bilariyaganj, Azamgarh, Uttar Pradesh, India · Contact: <a href="mailto:mfa75251@gmail.com">mfa75251@gmail.com</a></p>
 
       <p>
         DragPen is built with an <strong>offline-first architecture</strong>. Your teaching notes, screen annotations,
@@ -36,7 +36,7 @@
 
       <h2>1. Data DragPen Does NOT Collect</h2>
       <ul>
-        <li>We do <strong>not</strong> upload, view, or store your screen recordings, annotations, <code>.mypen</code> files, imported PDFs, or pasted images.</li>
+        <li>We do <strong>not</strong> upload, view, or store your screen recordings, annotations, <code>.dragpen</code> / <code>.mypen</code> project files, imported PDFs, or pasted images.</li>
         <li>We do <strong>not</strong> record keystrokes, monitor desktop activity outside the DragPen canvas, or sell user data to third parties.</li>
         <li>Handwriting-to-LaTeX recognition runs locally offline on your Windows device.</li>
       </ul>
@@ -49,9 +49,9 @@
 
       <h2>3. Pro License Activation &amp; Billing Data</h2>
       <ul>
-        <li>If you purchase DragPen Pro, payment details (card, UPI, billing address, tax invoices) are processed directly and securely by our Merchant of Record partner, <strong>Dodo Payments</strong>. DragPen never sees or stores raw card numbers.</li>
-        <li>When activating a Pro license key inside the app, DragPen transmits over HTTPS only your license key, your Windows computer name (so you can recognize activated devices), and a one-way cryptographic SHA-256 hash of your device identifier to enforce your allowed device limit and prevent duplicate refund or free-trial abuse.</li>
-        <li>Local license tokens are stored encrypted on your PC using Windows DPAPI.</li>
+        <li>If you purchase DragPen Pro, payment details (card, UPI where available, billing address, tax invoices) are processed directly and securely by our Merchant of Record partner, <strong>Dodo Payments</strong> (not by Microsoft). DragPen never sees or stores raw card numbers.</li>
+        <li>When activating a Pro license key inside the app, DragPen sends an HTTPS request to <strong>Dodo Payments</strong> containing your license key and a device display label composed of your Windows computer name plus a truncated one-way SHA-256 fingerprint suffix (so you can recognize activated PCs and enforce your 2-PC Monthly / 3-PC Lifetime limit). Subsequent license validation and deactivation requests send only your license key and Dodo device instance ID. Your raw Windows hardware <code>MachineGuid</code> never leaves your device.</li>
+        <li>Local license tokens and single-device 7-day trial / anti-abuse state are encrypted strictly on your PC using Windows DPAPI (<code>%LOCALAPPDATA%</code> and <code>HKCU\Software\DragPen</code>) and are never uploaded as tracking profiles.</li>
       </ul>
 
       <h2>4. Website Privacy &amp; Cookies</h2>
@@ -59,12 +59,17 @@
         This website sets no third-party advertising cookies or behavioral analytics trackers.
       </p>
 
-      <h2>5. Software Updates</h2>
+      <h2>5. Software Updates &amp; Distribution Channels</h2>
       <p>
-        Optional update checks read release metadata and verify cryptographic SHA-256 package hashes before downloading updates.
+        For direct installers downloaded from our website or GitHub, optional update checks read public GitHub release metadata and verify cryptographic SHA-256 package hashes before downloading updates. For Microsoft Store installations, application updates and Store download telemetry are managed exclusively by Microsoft Store under Microsoft&rsquo;s Privacy Statement.
       </p>
 
-      <h2>6. Contact &amp; Data Requests</h2>
+      <h2>6. Children&rsquo;s Privacy</h2>
+      <p>
+        DragPen is a classroom and presentation productivity tool for educators, students, and professionals. The app does not knowingly collect personal information directly from children under 13 (or the applicable minimum digital consent age in your jurisdiction). Paid Pro purchases and checkout accounts on Dodo Payments must be completed by a parent, guardian, educator, or adult account holder.
+      </p>
+
+      <h2>7. Contact &amp; Data Requests</h2>
       <p>
         Under applicable data protection laws (including GDPR and CCPA rights to access or delete personal records), if you wish to ask about privacy
         or request removal of license activation records associated with your purchase email, contact <strong>Mohd Faisal</strong> (Publisher, DragPen — Bilariyaganj, Azamgarh, Uttar Pradesh, India) at
