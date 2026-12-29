@@ -468,17 +468,17 @@ a:hover {
 
 .ui-vertical-layout {
   display: grid;
-  grid-template-columns: 132px minmax(0, 1fr);
+  grid-template-columns: 196px minmax(0, 1fr);
   gap: 20px;
   align-items: center;
   height: 100%;
 }
 
 .ui-stage-vertical {
-  background: linear-gradient(135deg, #f1f5f9 0%, #e0e7ff 100%);
+  background: linear-gradient(135deg, #f1f5f9 0%, #e6ecf8 100%);
   border: 1px solid var(--border);
   border-radius: 14px;
-  padding: 12px 10px;
+  padding: 14px 8px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -486,7 +486,7 @@ a:hover {
 
 .ui-stage-vertical img {
   display: block;
-  height: 320px;
+  height: 390px;
   width: auto;
   max-width: 100%;
 }
@@ -779,7 +779,7 @@ a:hover {
   }
   .ui-stage-vertical img {
     height: auto;
-    max-height: 380px;
+    max-height: 440px;
   }
   .ui-vertical-copy .pill-list {
     justify-content: center;
